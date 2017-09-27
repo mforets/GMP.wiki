@@ -1,4 +1,4 @@
-Links to software tools for polynomial optimization in Python:
+Links to software tools for polynomial optimization in **Python**:
 
 |Name|Brief description|
 |----|----|
@@ -9,3 +9,11 @@ Links to software tools for polynomial optimization in Python:
 Other links:
 
 - Blog post about [Semidefinite programming in Python](http://peterwittek.com/sdp-in-python.html)
+
+Links to software tools for polynomial optimization in **Julia**:
+
+|Name|Brief description|
+|----|----|
+|[PolyJuMP](https://github.com/JuliaOpt/PolyJuMP.jl)|A JuMP extension for Polynomial Optimization|
+
+- A presentation about [sum-of-squares optimization in Julia](http://www.juliaopt.org/developersmeetup/legat.pdf)
